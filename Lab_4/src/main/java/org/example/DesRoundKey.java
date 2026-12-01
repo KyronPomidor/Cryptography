@@ -3,7 +3,6 @@ package org.example;
 import java.util.Random;
 import java.util.Scanner;
 
-// DES: K+ is given. Find the round key Ki for a given i.
 public class DesRoundKey {
 
     // Permuted choice 2 (PC-2): 56 bits -> 48 bits
